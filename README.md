@@ -27,7 +27,7 @@ A simple and fun Tic Tac Toe (X-O) game built using **HTML**, **CSS**, and **Jav
 
  ## 🧪 How to Run the Project
 + **Clone the repository:**
-+  ```bash
++
 +  git clone https://github.com/your-username/AmazonClone.git
 +  cd AmazonClon
 
@@ -35,9 +35,9 @@ A simple and fun Tic Tac Toe (X-O) game built using **HTML**, **CSS**, and **Jav
 
  ## 🗂️ Project structure
 tic-tac-toe/
-├── index.html         # Main HTML file (structure of the game)
-├── style.css          # CSS file (styling and layout)
-├── script.js          # JavaScript file (game logic)
-├── README.md          # Project description for GitHub
++ ├── index.html         # Main HTML file (structure of the game)
++ ├── style.css          # CSS file (styling and layout)
++ ├── script.js          # JavaScript file (game logic)
++ ├── README.md          # Project description for GitHub
 
 ---
